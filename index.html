@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>Wilasinee Khamnumkhu — Portfolio</title>
+<title>Wilasinee Khamnamkoo — Portfolio</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;700;800&family=Inconsolata:wght@300;400;500&family=Lato:wght@300;400;700&display=swap" rel="stylesheet"/>
 <style>
@@ -107,6 +107,7 @@ h2{font-family:'Syne',sans-serif;font-size:clamp(30px,5vw,48px);font-weight:800;
 .sg-title{font-family:'Inconsolata',monospace;font-size:11px;color:var(--accent2);letter-spacing:0.1em;text-transform:uppercase;margin-bottom:20px}
 .sk{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px;font-size:14px}
 .sk:last-child{margin-bottom:0}
+.sk-lv{font-family:'Inconsolata',monospace;font-size:12px;color:var(--accent);white-space:nowrap}
 .sk-bar{width:72px;height:2px;background:var(--surface2);border-radius:2px;overflow:hidden}
 .sk-fill{height:100%;background:var(--accent);border-radius:2px;transition:width 1s ease}
 
@@ -152,6 +153,7 @@ footer{padding:40px 0;border-top:1px solid var(--border);text-align:center;font-
     <a class="nav-logo" href="#"><span>~/</span>wilasinee</a>
     <ul class="nav-links">
       <li><a href="#about">about</a></li>
+      <li><a href="#testing">testing</a></li>
       <li><a href="#project">project</a></li>
       <li><a href="#skills">skills</a></li>
       <li><a href="#experience">experience</a></li>
@@ -165,20 +167,20 @@ footer{padding:40px 0;border-top:1px solid var(--border);text-align:center;font-
   <div class="hero-inner">
     <div class="hero-line">
       <div class="hero-dot"></div>
-      <span class="hero-tag">AVAILABLE FOR FULL-TIME · SRIRACHA / REMOTE</span>
+      <span class="hero-tag">CHONBURI, THAILAND</span>
     </div>
-    <h1>Wilasinee<span class="line2">Khamnumkhu</span></h1>
-    <div class="hero-role">$ role → <span>IT Support · Application Support </span></div>
-    <p class="hero-desc">IT graduate who built and shipped a real automation system during co-op at KLN Seaport — identifying a manual pain point in the Support team and solving it end-to-end, cutting receipt processing from minutes to under 5 seconds.</p>
+    <h1>Wilasinee<span class="line2">Khamnamkoo</span></h1>
+    <div class="hero-role">$ role → <span>Application Support · Software Testing</span></div>
+    <p class="hero-desc">IT graduate working in application support for a hospital information system. I often do user acceptance testing (UAT) and write change requests, and I want to grow in software testing.</p>
     <div class="hero-cta">
-      <a href="#project" class="btn btn-primary">View Project →</a>
+      <a href="#testing" class="btn btn-primary">How I Test →</a>
+      <a href="#project" class="btn btn-ghost">View Projects</a>
       <a href="#contact" class="btn btn-ghost">Get in Touch</a>
     </div>
     <div class="hero-metrics">
-      <div><div class="metric-num">&lt;5s</div><div class="metric-label">receipt delivery time</div></div>
-      <div><div class="metric-num">90%+</div><div class="metric-label">OCR accuracy in production</div></div>
-      <div><div class="metric-num">7/7</div><div class="metric-label">test cases passed</div></div>
-      <div><div class="metric-num">26</div><div class="metric-label">n8n nodes prototyped</div></div>
+      <div><div class="metric-num">UAT</div><div class="metric-label">done often in my current job</div></div>
+      <div><div class="metric-num">12</div><div class="metric-label">test items in the EDC payment UAT</div></div>
+      <div><div class="metric-num">7/7</div><div class="metric-label">test cases passed, K-Digi Receipt Bot</div></div>
     </div>
   </div>
 </div>
@@ -190,29 +192,44 @@ footer{padding:40px 0;border-top:1px solid var(--border);text-align:center;font-
     <h2>Who I Am</h2>
     <div class="about-grid">
       <div class="about-text">
-        <p>I'm <strong>Cream (Wilasinee)</strong>, an IT graduate from Kasetsart University Sriracha Campus. I spent my 6-month co-op at KLN Seaport observing real IT Support workflows and building K-Digi Receipt Bot — an automation project assigned to me that helped reduce manual work for the Support team.</p>
-        <p>With guidance from AI tools and documentation, I designed the system architecture, connected external APIs, and built an admin dashboard. I also used n8n to prototype and validate the concept before writing the production code.</p>
-        <p>I enjoy solving real operational problems with automation — finding the manual pain point and replacing it with something that just works.</p>
+        <p>I'm <strong>Cream (Wilasinee)</strong>, an IT graduate from Kasetsart University Sriracha Campus. I work in application support for <strong>TrakCare</strong>, a hospital information system. I look into problems users report, write change requests (SCR) and test the changes before they are used.</p>
+        <p>Before that, I spent my 6-month co-op at KLN Seaport, where I saw how the IT Support team works and built K-Digi Receipt Bot with help from AI tools and documentation.</p>
+        <p>Doing UAT made me interested in testing. I like finding out why something does not work and explaining it clearly so it can be fixed.</p>
         <div class="about-chips">
-          <span class="chip">Python 3.12</span>
-          <span class="chip">FastAPI</span>
-          <span class="chip">LINE Bot SDK</span>
-          <span class="chip">REST APIs</span>
-          <span class="chip">SQLite</span>
+          <span class="chip">UAT</span>
+          <span class="chip">Test Cases</span>
+          <span class="chip">Change Requests</span>
+          <span class="chip">TrakCare</span>
+          <span class="chip">ServiceNow</span>
+          <span class="chip">Python</span>
+          <span class="chip">SQL</span>
           <span class="chip">n8n</span>
-          <span class="chip">IT Support</span>
         </div>
       </div>
       <div class="about-card">
         <div class="about-card-title">// info</div>
-        <div class="info-row"><span class="info-key">name</span><span class="info-val">Wilasinee Khamnumkhu</span></div>
+        <div class="info-row"><span class="info-key">name</span><span class="info-val">Wilasinee Khamnamkoo</span></div>
         <div class="info-row"><span class="info-key">email</span><span class="info-val"><a href="mailto:kimwilasinee30@gmail.com">kimwilasinee30@gmail.com</a></span></div>
         <div class="info-row"><span class="info-key">phone</span><span class="info-val">088-974-7073</span></div>
         <div class="info-row"><span class="info-key">github</span><span class="info-val"><a href="https://github.com/wkhamnamkoo" target="_blank">wkhamnamkoo</a></span></div>
         <div class="info-row"><span class="info-key">edu</span><span class="info-val">KU Sriracha — IT</span></div>
-        <div class="info-row"><span class="info-key">coop</span><span class="info-val">KLN Seaport · 2026</span></div>
-        <div class="info-row"><span class="info-key">status</span><span class="info-val" style="color:var(--accent)">✓ Available</span></div>
+        <div class="info-row"><span class="info-key">work</span><span class="info-val">Greenline Synergy</span></div>
+        <div class="info-row"><span class="info-key">coop</span><span class="info-val">KLN Seaport · 2025–2026</span></div>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTING -->
+<section id="testing">
+  <div class="wrap fade">
+    <div class="sec-label">02 — testing</div>
+    <h2>How I Test</h2>
+    <div class="proj-phases">
+      <div class="phase"><div class="phase-num">STEP 01</div><div class="phase-title">Understand the problem</div><div class="phase-desc">Talk to the user, look at the current behaviour and check what the result should be.</div></div>
+      <div class="phase"><div class="phase-num">STEP 02</div><div class="phase-title">Write the change request</div><div class="phase-desc">Describe how it works now and how it should work, so the development team can understand it.</div></div>
+      <div class="phase"><div class="phase-num">STEP 03</div><div class="phase-title">Prepare and run test cases</div><div class="phase-desc">Write short, clear test steps and run them on the training server, not on the live system.</div></div>
+      <div class="phase"><div class="phase-num">STEP 04</div><div class="phase-title">Record the result</div><div class="phase-desc">Keep before and after screenshots, note pass or fail, and send back anything that is not right.</div></div>
     </div>
   </div>
 </section>
@@ -220,14 +237,33 @@ footer{padding:40px 0;border-top:1px solid var(--border);text-align:center;font-
 <!-- PROJECT -->
 <section id="project">
   <div class="wrap fade">
-    <div class="sec-label">02 — project</div>
+    <div class="sec-label">03 — project</div>
     <h2>Featured Work</h2>
+    <div class="proj-card" style="margin-bottom:28px">
+      <div class="proj-top">
+        <span class="proj-badge">UAT · Greenline Synergy</span>
+      </div>
+      <div class="proj-body">
+        <div class="proj-title">EDC Payment Integration</div>
+        <div class="proj-sub">User Acceptance Testing for a Hospital Payment System</div>
+        <p class="proj-desc">This project linked card payment machines to the hospital system, so cashiers enter the amount only once. The system was developed by the central team. I took part in UAT and helped coordinate the rollout.</p>
+        <div class="proj-phases" style="margin-bottom:0">
+          <div class="phase">
+            <div class="phase-num">WHAT I TESTED</div>
+            <div class="phase-title">12 test items</div>
+            <div class="phase-desc">Different payment methods, for both outpatients and inpatients.</div>
+          </div>
+          <div class="phase">
+            <div class="phase-num">WHAT I LEARNED</div>
+            <div class="phase-title">Be clear about what was not tested</div>
+            <div class="phase-desc">Some payment methods could not be fully tested because there was no test environment, so I recorded them clearly instead of marking them as passed.</div>
+          </div>
+        </div>
+      </div>
+    </div>
     <div class="proj-card">
       <div class="proj-top">
-        <span class="proj-badge">Production · KLN Seaport</span>
-        <div class="proj-links">
-          <a href="https://github.com/wkhamnamkoo/kdigi-receipt-bot" target="_blank" class="proj-link">GitHub ↗</a>
-        </div>
+        <span class="proj-badge">Co-op Project · KLN Seaport</span>
       </div>
       <div class="proj-body">
         <div class="proj-title">K-Digi Receipt Bot</div>
@@ -244,6 +280,11 @@ footer{padding:40px 0;border-top:1px solid var(--border);text-align:center;font-
             <div class="phase-title">Python + FastAPI</div>
             <div class="phase-desc">Migrated to production Python 3.12 + FastAPI for full control: custom error handling, role-based dashboard, and proper database logging.</div>
           </div>
+        </div>
+        <div class="phase" style="margin-bottom:28px">
+          <div class="phase-num">TESTING</div>
+          <div class="phase-title">7 test cases, all passed in the test environment</div>
+          <div class="phase-desc">When OCR cannot read a slip, or the reference number or invoice is not found, the case goes to the Support team instead of failing silently.</div>
         </div>
         <div class="feat-grid">
           <div class="feat"><div><strong>Typhoon OCR Pipeline</strong> — Base64 image → extract Ref No. (12-digit) + Amount via 4-pattern regex</div></div>
@@ -266,32 +307,28 @@ footer{padding:40px 0;border-top:1px solid var(--border);text-align:center;font-
 <!-- SKILLS -->
 <section id="skills">
   <div class="wrap fade">
-    <div class="sec-label">03 — skills</div>
+    <div class="sec-label">04 — skills</div>
     <h2>Technical Skills</h2>
     <div class="skills-grid">
       <div class="sg">
-        <div class="sg-title">Backend</div>
-        <div class="sk"><span>Python</span><div class="sk-bar"><div class="sk-fill" style="width:90%"></div></div></div>
-        <div class="sk"><span>FastAPI</span><div class="sk-bar"><div class="sk-fill" style="width:85%"></div></div></div>
-        <div class="sk"><span>REST API Design</span><div class="sk-bar"><div class="sk-fill" style="width:80%"></div></div></div>
-        <div class="sk"><span>SQLite / SQL</span><div class="sk-bar"><div class="sk-fill" style="width:78%"></div></div></div>
-        <div class="sk"><span>Regex / Text parsing</span><div class="sk-bar"><div class="sk-fill" style="width:82%"></div></div></div>
+        <div class="sg-title">Testing</div>
+        <div class="sk"><span>UAT / Test cases</span><span class="sk-lv">Used at work</span></div>
+        <div class="sk"><span>Change requests (SCR)</span><span class="sk-lv">Used at work</span></div>
+        <div class="sk"><span>Test documentation</span><span class="sk-lv">Used at work</span></div>
       </div>
       <div class="sg">
-        <div class="sg-title">Integration &amp; Tools</div>
-        <div class="sk"><span>LINE Bot SDK v3</span><div class="sk-bar"><div class="sk-fill" style="width:88%"></div></div></div>
-        <div class="sk"><span>OCR / AI API</span><div class="sk-bar"><div class="sk-fill" style="width:80%"></div></div></div>
-        <div class="sk"><span>n8n Automation</span><div class="sk-bar"><div class="sk-fill" style="width:75%"></div></div></div>
-        <div class="sk"><span>Git / GitHub</span><div class="sk-bar"><div class="sk-fill" style="width:80%"></div></div></div>
-        <div class="sk"><span>ngrok / Webhook</span><div class="sk-bar"><div class="sk-fill" style="width:78%"></div></div></div>
+        <div class="sg-title">Systems &amp; Tools</div>
+        <div class="sk"><span>TrakCare</span><span class="sk-lv">Used at work</span></div>
+        <div class="sk"><span>ServiceNow</span><span class="sk-lv">Used at work</span></div>
+        <div class="sk"><span>n8n</span><span class="sk-lv">Used in co-op</span></div>
+        <div class="sk"><span>Git / GitHub</span><span class="sk-lv">Used in co-op</span></div>
       </div>
       <div class="sg">
-        <div class="sg-title">Frontend &amp; Other</div>
-        <div class="sk"><span>HTML / CSS / JS</span><div class="sk-bar"><div class="sk-fill" style="width:75%"></div></div></div>
-        <div class="sk"><span>System Analysis</span><div class="sk-bar"><div class="sk-fill" style="width:80%"></div></div></div>
-        <div class="sk"><span>IT Support</span><div class="sk-bar"><div class="sk-fill" style="width:85%"></div></div></div>
-        <div class="sk"><span>Documentation</span><div class="sk-bar"><div class="sk-fill" style="width:82%"></div></div></div>
-        <div class="sk"><span>AI-Assisted Dev</span><div class="sk-bar"><div class="sk-fill" style="width:90%"></div></div></div>
+        <div class="sg-title">Development</div>
+        <div class="sk"><span>Python / FastAPI</span><span class="sk-lv">Intermediate</span></div>
+        <div class="sk"><span>LINE Bot SDK v3</span><span class="sk-lv">Intermediate</span></div>
+        <div class="sk"><span>SQL / SQLite</span><span class="sk-lv">Basic</span></div>
+        <div class="sk"><span>HTML / CSS / JS</span><span class="sk-lv">Basic</span></div>
       </div>
     </div>
   </div>
@@ -300,21 +337,36 @@ footer{padding:40px 0;border-top:1px solid var(--border);text-align:center;font-
 <!-- EXPERIENCE -->
 <section id="experience">
   <div class="wrap fade">
-    <div class="sec-label">04 — experience</div>
+    <div class="sec-label">05 — experience</div>
     <h2>Experience &amp; Education</h2>
     <div style="display:grid;gap:20px">
+      <div class="exp-card">
+        <div class="exp-date">May 2026 –<br/>Present<br/><br/>Chonburi</div>
+        <div>
+          <div class="exp-co">GREENLINE SYNERGY CO., LTD. (BDMS GROUP)</div>
+          <div class="exp-title">IT Application Service</div>
+          <ul class="exp-list">
+            <li>Support users of TrakCare, the hospital information system, at two hospitals in Chonburi</li>
+            <li>Check reported problems and pass them to the central team with the details they need</li>
+            <li>Write change requests (SCR) describing the current problem and the expected result</li>
+            <li>Prepare UAT test cases, test on the training server and record results with screenshots</li>
+            <li>Took part in UAT for linking card payment machines (EDC) to TrakCare, covering 12 test items</li>
+          </ul>
+        </div>
+      </div>
       <div class="exp-card">
         <div class="exp-date">Nov 2025 –<br/>Apr 2026<br/><br/>Sriracha,<br/>Chonburi</div>
         <div>
           <div class="exp-co">KLN SEAPORT CO., LTD.</div>
           <div class="exp-title">Application Support Intern</div>
           <ul class="exp-list">
-            <li>Designed and built K-Digi Receipt Bot — a production-deployed full-stack automated receipt delivery system for KLN Seaport customers</li>
+            <li>Designed and built K-Digi Receipt Bot — an automated receipt delivery system for KLN Seaport customers</li>
             <li>Developed LINE Bot backend with Python 3.12 + FastAPI, handling Webhook events, image processing, and Flex Message delivery</li>
             <li>Integrated Typhoon OCR API with regex post-processing to extract payment data from slip images with 90%+ accuracy</li>
             <li>Built Admin Dashboard with SHA-256+salt authentication, role-based access (admin/support), and Double-claim Guard</li>
             <li>Prototyped system using n8n (26-node workflow) to validate concept before migrating to production Python codebase</li>
             <li>Shadowed IT Support team on-site to observe real-world user support workflows and incident handling procedures</li>
+            <li>Tested the bot with 7 test cases; all passed in the test environment</li>
           </ul>
         </div>
       </div>
@@ -350,9 +402,9 @@ footer{padding:40px 0;border-top:1px solid var(--border);text-align:center;font-
 <!-- CONTACT -->
 <section id="contact">
   <div class="wrap fade">
-    <div class="sec-label">05 — contact</div>
+    <div class="sec-label">06 — contact</div>
     <h2>Let's Connect</h2>
-    <p style="color:var(--muted);margin-bottom:40px;max-width:480px">Actively looking for full-time opportunities in IT Support or Application Support. Feel free to reach out.</p>
+    <p style="color:var(--muted);margin-bottom:40px;max-width:480px">Feel free to contact me about software testing, application support or my project.</p>
     <div class="contact-wrap">
       <a href="mailto:kimwilasinee30@gmail.com" class="cc">
         <div class="cc-icon">✉️</div>
@@ -371,7 +423,7 @@ footer{padding:40px 0;border-top:1px solid var(--border);text-align:center;font-
 </section>
 
 <footer>
-  <div class="wrap">© 2026 Wilasinee Khamnumkhu — built with care</div>
+  <div class="wrap">© 2026 Wilasinee Khamnamkoo — built with care</div>
 </footer>
 
 <script>
